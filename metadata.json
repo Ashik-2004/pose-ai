@@ -1,0 +1,10 @@
+{
+  "name": "PoseAI",
+  "description": "An AI-powered mobile web camera application using MediaPipe for real-time pose guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
